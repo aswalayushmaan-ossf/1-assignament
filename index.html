@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie Hub Restaurant</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- 1. Restaurant Header -->
+    <header id="home">
+        <h1>Foodie Hub</h1>
+        <p>Fresh Food, <span>Happy Mood!</span></p>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#order">Order</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- 2. About Us -->
+    <section id="about" class="section">
+        <h2>About Us</h2>
+
+        <p>
+            Welcome to Foodie Hub, where taste meets happiness.
+            We serve delicious and fresh food prepared with love.
+        </p>
+
+        <p>
+            Our restaurant provides <span>quality food</span>
+            at affordable prices.<br>
+            Visit us and enjoy your favourite meals!
+        </p>
+    </section>
+
+    <!-- 3. Food Categories -->
+    <section class="section">
+        <h2>Food Categories</h2>
+
+        <ul>
+            <li>Pizza</li>
+            <li>Burgers</li>
+            <li>Pasta</li>
+            <li>Sandwiches</li>
+            <li>Desserts</li>
+        </ul>
+
+        <h2>Top 5 Popular Items</h2>
+
+        <ol>
+            <li>Cheese Pizza</li>
+            <li>Veg Burger</li>
+            <li>White Sauce Pasta</li>
+            <li>French Fries</li>
+            <li>Chocolate Brownie</li>
+        </ol>
+    </section>
+
+    <!-- 4. Food Menu -->
+    <section id="menu" class="section">
+        <h2>Our Food Menu</h2>
+
+        <table>
+            <tr>
+                <th>Item</th>
+                <th>Category</th>
+                <th>Price</th>
+                <th>Availability</th>
+            </tr>
+
+            <tr>
+                <td>Cheese Pizza</td>
+                <td>Pizza</td>
+                <td>₹199</td>
+                <td>Available</td>
+            </tr>
+
+            <tr>
+                <td>Veg Burger</td>
+                <td>Burger</td>
+                <td>₹99</td>
+                <td>Available</td>
+            </tr>
+
+            <tr>
+                <td>White Sauce Pasta</td>
+                <td>Pasta</td>
+                <td>₹179</td>
+                <td>Available</td>
+            </tr>
+
+            <tr>
+                <td>French Fries</td>
+                <td>Snacks</td>
+                <td>₹89</td>
+                <td>Available</td>
+            </tr>
+
+            <tr>
+                <td>Chocolate Brownie</td>
+                <td>Dessert</td>
+                <td>₹129</td>
+                <td>Available</td>
+            </tr>
+
+            <tr>
+                <td>Veg Sandwich</td>
+                <td>Sandwich</td>
+                <td>₹119</td>
+                <td>Available</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- 5. Special Offer -->
+    <section class="offer">
+        <h2>Today's Special Offer!</h2>
+
+        <p>
+            <span>BUY 1 GET 1 FREE</span>
+            on selected pizzas.
+        </p>
+
+        <p>Order today and enjoy delicious food!</p>
+    </section>
+
+    <!-- 6. Multimedia Section -->
+    <section class="section">
+        <h2>Our Delicious Food</h2>
+
+        <img
+            src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500"
+            alt="Delicious Pizza"
+            width="250">
+
+        <img
+            src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500"
+            alt="Delicious Burger"
+            width="250">
+
+        <h3>Listen to Restaurant Music</h3>
+
+        <audio controls>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+            type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+    </section>
+
+    <!-- 7. Order Form -->
+    <section id="order" class="section">
+        <h2>Order Now</h2>
+
+        <form>
+
+            <h3>Customer Information</h3>
+
+            <label>Name:</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Phone Number:</label>
+            <input type="tel" placeholder="Enter phone number">
+
+            <h3>Food Selection</h3>
+
+            <label>Select Food:</label>
+
+            <select>
+                <option>Cheese Pizza</option>
+                <option>Veg Burger</option>
+                <option>White Sauce Pasta</option>
+                <option>French Fries</option>
+                <option>Chocolate Brownie</option>
+                <option>Veg Sandwich</option>
+            </select>
+
+            <label>Quantity:</label>
+            <input type="number" min="1" max="20" value="1">
+
+            <h3>Select Size</h3>
+
+            <input type="radio" name="size"> Small
+            <input type="radio" name="size"> Medium
+            <input type="radio" name="size"> Large
+
+            <h3>Extra Toppings</h3>
+
+            <input type="checkbox"> Extra Cheese
+            <input type="checkbox"> Mushroom
+            <input type="checkbox"> Olives
+            <input type="checkbox"> Jalapeno
+
+            <h3>Delivery Address</h3>
+
+            <textarea rows="4" cols="40"
+            placeholder="Enter your address"></textarea>
+
+            <br><br>
+
+            <button type="submit">Order Now</button>
+
+            <button type="reset">Reset</button>
+
+        </form>
+    </section>
+
+    <!-- 8. Contact Section -->
+    <footer id="contact">
+        <h2>Contact Us</h2>
+
+        <p>Address: Faridabad, Haryana</p>
+        <p>Phone: 9876543210</p>
+        <p>Email: aswalayushmaan@gmail.com</p>
+
+        <p>© 2026 Foodie Hub Restaurant</p>
+    </footer>
+
+</body>
+</html>
